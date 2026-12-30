@@ -18,4 +18,12 @@ The first release is planned for Apple Silicon Macs with Antigravity, Codex CLI,
 8. **Local storage and export**　Project knowledge stays local by default and remains exportable after cancellation. AI hosts handle their own data under their policies.
 9. **Monthly subscription**　US$35 per month, billed automatically, with up to five host authorization slots per subscription.
 
-[Official website](https://ai-hub-dual-core.pages.dev/) · [Member Help](https://ai-hub-dual-core.pages.dev/help/)
+[Official website](https://ai-hub-dual-core.pages.dev/en/) · [Member Help](https://ai-hub-dual-core.pages.dev/en/help/)
+
+## Installation and support
+
+1. Confirm that your Apple Silicon Mac and AI client are within the first-release support scope above.
+2. Sign in to the [Member Center](https://ai-hub-dual-core.pages.dev/en/account/) and follow the [installation guide](https://ai-hub-dual-core.pages.dev/en/help/). Commercial checkout and installer downloads are currently closed.
+3. When available, verify the installer source and its SHA-256 checksum before installing. Keep macOS security protections enabled. Use the member guides to update, uninstall or export your local knowledge.
+
+Your AI client or model provider may bill separately. See the [refund policy](https://ai-hub-dual-core.pages.dev/en/refunds/) or [contact support](https://ai-hub-dual-core.pages.dev/en/contact/).
