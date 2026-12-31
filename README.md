@@ -6,24 +6,28 @@ Fewer Detours. Intelligence That Builds Over Time.
 
 Move beyond redundant computation and isolated conversations. Let every AI collaboration create greater value for the future.
 
-The first release is planned for Apple Silicon Macs with Antigravity, Codex CLI, and Claude Code. Check the Member Center for current availability.
+The first release supports Apple Silicon Macs with Antigravity, Codex CLI, and Claude Code. The subscription is US$35 per month, renews automatically, and includes up to five supported host authorization slots.
 
-1. **Two engines working together**　Keep requirements and line references visible in long files and retrieve related project context. Results vary with the file, query, and host.
-2. **L3 source freshness checks**　When a note has a local source, check its reference and current context to reduce reliance on outdated requirements.
-3. **Review missed retrievals (MISS)**　Find and review missed or incorrect results and candidate aliases in the supported workflow.
-4. **Carry decisions across sessions**　Save requirements, constraints, and decisions with references you can retrieve in a new conversation.
-5. **Keep workspaces separate**　Maintain separate project knowledge for each workspace.
-6. **Connect each supported host once**　Set up the integration for each supported host and use it within approved workspaces and workflows.
-7. **Develop reusable project knowledge**　Move from a single document review to decisions and references you can revisit over time.
-8. **Local storage and export**　Project knowledge stays local by default and remains exportable after cancellation. AI hosts handle their own data under their policies.
-9. **Monthly subscription**　US$35 per month, billed automatically, with up to five host authorization slots per subscription.
+[Subscribe](https://ai-hub-dual-core.pages.dev/en/pricing/) · [Member Center](https://ai-hub-dual-core.pages.dev/en/account/) · [Installation and FAQ](https://ai-hub-dual-core.pages.dev/en/help/#modes-and-faq)
 
-[Official website](https://ai-hub-dual-core.pages.dev/en/) · [Member Help](https://ai-hub-dual-core.pages.dev/en/help/)
+## How the two cores work together
+
+- The Efficiency Core focuses a long local file review on relevant lines and preserves their original locations.
+- The Knowledge Graph preserves workspace decisions and their sources so you can retrieve them in a later conversation.
+- Source freshness checks help flag stale references. The MISS workflow helps review missing or incorrect retrievals. Each workspace keeps its own knowledge, which remains exportable after cancellation.
+
+For example, when a release review picks up after an earlier conversation, the two cores can bring the relevant file lines and the saved decision into the current workflow. Behavior varies by host, file, and query.
+
+## Performance & Real-World Evidence
+
+Across three historical RC14 matched tasks, aggregate input tokens decreased 29.72%, uncached input tokens decreased 36.80%, and elapsed time decreased 19.47%. One task used 25.98% more input tokens. These results describe the recorded RC14 conditions. The public evidence section also covers historical retrieval checks and a real commercialization work trace.
+
+[Evidence and measurement scope](https://ai-hub-dual-core.pages.dev/en/evidence/) · [Weekly evidence updates](https://ai-hub-dual-core.pages.dev/en/evidence/#weekly)
 
 ## Installation and support
 
-1. Confirm that your Apple Silicon Mac and AI client are within the first-release support scope above.
-2. Sign in to the [Member Center](https://ai-hub-dual-core.pages.dev/en/account/) and follow the [installation guide](https://ai-hub-dual-core.pages.dev/en/help/). Commercial checkout and installer downloads are currently closed.
-3. When available, verify the installer source and its SHA-256 checksum before installing. Keep macOS security protections enabled. Use the member guides to update, uninstall or export your local knowledge.
+1. Confirm that you use an Apple Silicon Mac and one of the supported hosts above.
+2. Sign in to the Member Center. After payment is confirmed, claim access and download the approved r4-doc1 installer and checksum.
+3. Verify the checksum, keep macOS security protections enabled, and follow the member guides for installation, updates, removal, and local knowledge export.
 
-Your AI client or model provider may bill separately. See the [refund policy](https://ai-hub-dual-core.pages.dev/en/refunds/) or [contact support](https://ai-hub-dual-core.pages.dev/en/contact/).
+Your model or AI client provider may bill separately. [Refund policy](https://ai-hub-dual-core.pages.dev/en/refunds/) · [Support](https://ai-hub-dual-core.pages.dev/en/contact/)
