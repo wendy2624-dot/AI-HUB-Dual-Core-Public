@@ -1,5 +1,12 @@
 # AI-HUB Dual Core
 
+## Watch the Brand Film · 觀看品牌概念影片
+
+[![AI-HUB Dual Core brand film cover](https://ai-hub-dual-core.pages.dev/assets/brand-film/poster.jpg)](https://ai-hub-dual-core.pages.dev/en/?utm_source=github&utm_medium=referral&utm_campaign=brand_film#brand-video)
+
+[Watch the Brand Film](https://ai-hub-dual-core.pages.dev/en/?utm_source=github&utm_medium=referral&utm_campaign=brand_film#brand-video) · [觀看品牌概念影片](https://ai-hub-dual-core.pages.dev/zh-tw/?utm_source=github&utm_medium=referral&utm_campaign=brand_film#brand-video)
+
+
 ![AI-HUB Dual Core website hero](./brand-a.png)
 
 Fewer Detours. Intelligence That Builds Over Time.
